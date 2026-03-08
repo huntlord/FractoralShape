@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: black;
+    gap: 20px;
+    overflow: hidden;
+}
+
+#canvas1 {
+    border: 2px solid white;
+    width: 90vmin;
+    height: 90vmin;
+    max-width: 600px;
+    max-height: 600px;
+}
+
+#mutateBtn {
+    padding: 12px 24px;
+    cursor: pointer;
+    background-color: aqua;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+
+}
+
+#mutateBtn:hover {
+    background-color: bisque;
+}
